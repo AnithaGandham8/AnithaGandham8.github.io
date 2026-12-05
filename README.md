@@ -2,8 +2,8 @@
 
 Master of Information Technology graduate from **The University of Queensland** (2026), based in **Brisbane, Australia**. I build data pipelines, web applications and AI tools, mainly in **Python, SQL and Django**.
 
-- 🌐 **Portfolio:** (anithagandham8.github.io](https://anithagandham8.github.io)
-- 💼 **LinkedIn:** [linkedin.com/in/nagaanithagandham](https://www.linkedin.com/in/nagaanithagandham)
+- 🌐 **Portfolio:** [github](https://anithagandham8.github.io)
+- 💼 **LinkedIn:** [linkedin](https://www.linkedin.com/in/nagaanithagandham)
 - 📫 **Email:** anithagandham888@gmail.com
 - 🔎 **Open to:** graduate and junior roles in software development, data and AI in Brisbane and the Gold Coast
 
